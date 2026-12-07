@@ -87,5 +87,8 @@ PRODUCT_PACKAGES += \
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/oneplus/sm8650-common/common.mk)
 
+# Inherit OPlus Camera if present.
+$(call inherit-product-if-exists, vendor/oplus/camera/opluscamera.mk)
+
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/oneplus/corvette/corvette-vendor.mk)
