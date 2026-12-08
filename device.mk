@@ -22,6 +22,10 @@ PRODUCT_COPY_FILES += \
 TARGET_SCREEN_HEIGHT := 2780
 TARGET_SCREEN_WIDTH := 1264
 
+# Camera
+$(call soong_config_set_bool,camera,allow_nonincreasing_timestamps,true)
+$(call soong_config_set,camera,package_name,com.oplus.packageName)
+
 # Display
 PRODUCT_PACKAGES += \
     OplusLtpo \
